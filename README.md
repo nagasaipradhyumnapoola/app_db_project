@@ -1,6 +1,8 @@
 # Teacher Login & Student Database Management System
 
-A minimal, professional, and secure full-stack Student Database Management System built with **React + Vite** and **Supabase PostgreSQL & Auth**. Designed for a 10-mark college DBMS practical examination.
+A student records application built for a college DBMS practical. Teachers can sign in, add students, search and update records, or delete them. Access rules are designed to keep each teacher's records separate.
+
+Built with **React + Vite**, a Java backend and **Supabase PostgreSQL & Auth**.
 
 ---
 
